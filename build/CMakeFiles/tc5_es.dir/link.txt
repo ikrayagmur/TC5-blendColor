@@ -1,0 +1,1 @@
+/usr/bin/cc    CMakeFiles/tc5_es.dir/src/main.c.o  -o tc5_es  -lglfw3 -lGLESv2 -lm -ldl -lpthread 

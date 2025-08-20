@@ -1,0 +1,3 @@
+/home/ikra/tc5-es/build/CMakeFiles/rebuild_cache.dir
+/home/ikra/tc5-es/build/CMakeFiles/edit_cache.dir
+/home/ikra/tc5-es/build/CMakeFiles/tc5_es.dir
